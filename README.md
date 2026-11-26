@@ -19,4 +19,4 @@ Embedded C basics and GPIO (Arduino-style C, tested on Arduino Uno pinouts).
 - Dice: LEDs pins 2-8, button pin 9 to GND, buzzer pin 10
 
 ## Author
-Your Name – Skill Nexis Internship
+Paluru Santhoah– Skill Nexis Internship
